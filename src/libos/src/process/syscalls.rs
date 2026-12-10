@@ -470,7 +470,7 @@ pub fn do_getegid() -> Result<isize> {
     Ok(0)
 }
 
-// Occlum is a single user enviroment, so only group 0 is supported
+// Occlum is a single user environment, so only group 0 is supported
 pub fn do_getgroups(size: isize, buf_ptr: *mut u32) -> Result<isize> {
     if size < 0 {
         return_errno!(EINVAL, "buffer size is incorrect");
